@@ -59,7 +59,7 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemonâ
 * **Login on the Android/iOS app to choose your starter** (you can use [Bluestacks](http://www.bluestacks.com))
 * Logout from the official app
 * Enable Sideloading on your device ([instructions here](https://msdn.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development))
-* Download this appx file (*coming soon*)
+* Download this appx file (**coming soon**)
 * Copy it on your phone and launch it using a file manager
 * Launch the app on your device
 * Login
