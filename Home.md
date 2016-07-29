@@ -5,6 +5,9 @@
 1. [Current features](https://github.com/ST-Apps/PoGo-UWP/wiki#current-features)
 1. [Todo](https://github.com/ST-Apps/PoGo-UWP/wiki#todo)
 1. [Known issues](https://github.com/ST-Apps/PoGo-UWP/wiki#known-issues)
+1. [What do I need](https://github.com/ST-Apps/PoGo-UWP/wiki#what-do-i-need)
+1. [Instructions (beginner)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-beginner)
+1. [Instructions (expert)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-expert)
 1. [FAQ](https://github.com/ST-Apps/PoGo-UWP/wiki#faq)
 1. [Credits](https://github.com/ST-Apps/PoGo-UWP/wiki#credits)
 
@@ -43,6 +46,37 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemon�
 * Random crashes when tapping/panning map after catching a Pokemon™ or after visiting a PokeStop
 * Map elements are shown on wrong position if you zoom out too much
 * Menus and text don't scale with screen size
+
+# What do I need
+
+* Images for missing buttons (inventory, Pokedex™ and other things)
+* Strings (item names, descriptions)
+* Park/Desert backgrounds
+
+# Instructions (beginner)
+
+* Create a [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account
+* **Login on the Android/iOS app to choose your starter** (you can use [Bluestacks](http://www.bluestacks.com))
+* Logout from the official app
+* Enable Sideloading on your device ([instructions here](https://msdn.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development))
+* Download this appx file (*coming soon*)
+* Copy it on your phone and launch it using a file manager
+* Launch the app on your device
+* Login
+* Have fun
+
+# Instructions (expert)
+
+* Create a [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account
+* **Login on the Android/iOS app to choose your starter** (you can use [Bluestacks](http://www.bluestacks.com))
+* Logout from the official app
+* Enable Developer mode on your device ([instructions here](https://msdn.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development))
+* Clone this repo OR download it as a zip file
+* Open the solution using *Visual Studio 2015*
+* Create *PokemonGo_UWP.Utils.ApplicationKeys* class and add your *MapServiceToken* and, optionally, *HockeyAppToken* strings
+* Build and deploy
+* Login
+* Have fun
 
 # FAQ
 
