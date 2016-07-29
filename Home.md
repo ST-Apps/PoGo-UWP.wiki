@@ -79,7 +79,7 @@ The goal of this project is to learn and experiment, but if you want to support 
 
 * Download my free beta app [One Auth](https://www.microsoft.com/en-us/store/apps/one-auth/9nblggh4nhtl)
 * Donate using PayPal (**coming soon**)
-* Donate using BitCoin (**coming soon**)
+* Donate using BitCoin - [144ZznmVQ5FWhVMmGD2BQaaYkf1jyNtdcN](bitcoin:144ZznmVQ5FWhVMmGD2BQaaYkf1jyNtdcN)
 
 # Instructions (expert)
 
