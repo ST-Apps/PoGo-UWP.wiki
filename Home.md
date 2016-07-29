@@ -6,6 +6,7 @@
 1. [Todo](https://github.com/ST-Apps/PoGo-UWP/wiki#todo)
 1. [Known issues](https://github.com/ST-Apps/PoGo-UWP/wiki#known-issues)
 1. [What do I need](https://github.com/ST-Apps/PoGo-UWP/wiki#what-do-i-need)
+1. [How to help](https://github.com/ST-Apps/PoGo-UWP/wiki#how-to-help)
 1. [Instructions (beginner)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-beginner)
 1. [Instructions (expert)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-expert)
 1. [FAQ](https://github.com/ST-Apps/PoGo-UWP/wiki#faq)
@@ -53,6 +54,12 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemonâ
 * Strings (item names, descriptions)
 * Park/Desert backgrounds
 
+# How to help
+
+If you want to provide feedback and/or report a bug, please use [Github Issues](https://github.com/ST-Apps/PoGo-UWP/issues) (you'll need a free GitHub account). To make things easier, please search for opened issues before starting a new one so that we avoid useless duplicates.
+
+**Every kind of help is appreciated, feel free to submit a pull request if you feel that you can improve my code or add new features!**
+
 # Instructions (beginner)
 
 * Create a [Pokemonâ„¢ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account
@@ -64,6 +71,14 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemonâ
 * Launch the app on your device
 * Login
 * Have fun
+
+# Support my work
+
+The goal of this project is to learn and experiment, but if you want to support my work please do one of the following:
+
+* Download my free beta app [One Auth](https://www.microsoft.com/en-us/store/apps/one-auth/9nblggh4nhtl)
+* Donate using PayPal (**coming soon**)
+* Donate using BitCoin (**coming soon**)
 
 # Instructions (expert)
 
