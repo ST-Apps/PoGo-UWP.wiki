@@ -1,7 +1,7 @@
 ### Table of contents
 
-1. [What is PoGo-UWP](https://github.com/ST-Apps/PoGo-UWP/wiki/Home#what-is-pogo-uwp)
-1. [Credits](https://github.com/ST-Apps/PoGo-UWP/wiki/Home#credits)
+1. [What is PoGo-UWP](https://github.com/ST-Apps/PoGo-UWP/wiki#what-is-pogo-uwp)
+1. [Credits](https://github.com/ST-Apps/PoGo-UWP/wiki#credits)
 
 # What is PoGo-UWP?
 
