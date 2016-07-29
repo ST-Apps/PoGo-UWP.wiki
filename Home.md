@@ -3,6 +3,9 @@
 1. [What is PoGo-UWP?](https://github.com/ST-Apps/PoGo-UWP/wiki#what-is-pogo-uwp)
 1. [Why PoGo-UWP?](https://github.com/ST-Apps/PoGo-UWP/wiki#why-pogo-uwp)
 1. [Current features](https://github.com/ST-Apps/PoGo-UWP/wiki#current-features)
+1. [Todo](https://github.com/ST-Apps/PoGo-UWP/wiki#todo)
+1. [Known issues](https://github.com/ST-Apps/PoGo-UWP/wiki#known-issues)
+1. [FAQ](https://github.com/ST-Apps/PoGo-UWP/wiki#faq)
 1. [Credits](https://github.com/ST-Apps/PoGo-UWP/wiki#credits)
 
 # What is PoGo-UWP?
@@ -29,9 +32,35 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemonâ
 * Move to [POGOLib](https://github.com/AeonLucid/POGOLib)
 * Improve layout/UI/animations
 * Fix crashes
+* Add Google Login support
+* Make better code
 * Add eggs support
 * Add Pokedex and inventory management
 * Add gyms support
+
+# Known issues
+
+* Random crashes when tapping/panning map after catching a Pokemonâ„¢ or after visiting a PokeStop
+* Map elements are shown on wrong position if you zoom out too much
+* Menus and text don't scale with screen size
+
+# FAQ
+
+> Will this work on Windows Phone 8.1?
+
+No. But everyone's free to port my code to WP8.1 if he wishes.
+
+> Does the game support AR & 3D?
+
+No, for both of them. I'm just a single dev, I'm not Niantic.
+
+> Can I play with the same account that I'm using on my Android/iOS device?
+
+Yes.
+
+> Will it run on low-end devices?
+
+It should, but I couldn't test it. It works with the 512MB-ram emulator, so I'm quite confident that it should be ok on real devices too.
 
 # Credits
 
