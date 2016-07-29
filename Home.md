@@ -7,6 +7,7 @@
 1. [Known issues](https://github.com/ST-Apps/PoGo-UWP/wiki#known-issues)
 1. [What do I need](https://github.com/ST-Apps/PoGo-UWP/wiki#what-do-i-need)
 1. [How to help](https://github.com/ST-Apps/PoGo-UWP/wiki#how-to-help)
+1. [Support my work](https://github.com/ST-Apps/PoGo-UWP/wiki#support-my-work)
 1. [Instructions (beginner)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-beginner)
 1. [Instructions (expert)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-expert)
 1. [FAQ](https://github.com/ST-Apps/PoGo-UWP/wiki#faq)
