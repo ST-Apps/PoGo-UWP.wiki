@@ -22,8 +22,7 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemonâ
 
 * Because learning new things is always cool
 * Because it could be done
-* Because Windows Mobile users should have the same chances to play as users of the other platforms
-* Because Microsoft rejected my job application saying that I wasn't showing enough "passion", and this proves them wrong
+* Because Microsoft rejected my job application saying that I wasn't showing enough "passion", and this proves them wrong :)
 
 # Current features
 
@@ -35,7 +34,7 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemonâ
 
 # Todo
 
-* Move to [POGOLib](https://github.com/AeonLucid/POGOLib)
+* Move to [POGOLib](https://github.com/AeonLucid/POGOLib) OR to the previous [Rocket-API](https://github.com/FeroxRev/Pokemon-Go-Rocket-API) based on which repo gets updated the most
 * Improve layout/UI/animations
 * Fix crashes
 * Add Google Login support
