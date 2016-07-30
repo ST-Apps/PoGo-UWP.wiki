@@ -11,6 +11,7 @@
 1. [Instructions (beginner)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-beginner)
 1. [Instructions (expert)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-expert)
 1. [FAQ](https://github.com/ST-Apps/PoGo-UWP/wiki#faq)
+1. [Legal](https://github.com/ST-Apps/PoGo-UWP/wiki#legal)
 1. [Credits](https://github.com/ST-Apps/PoGo-UWP/wiki#credits)
 
 # What is PoGo-UWP?
@@ -117,6 +118,10 @@ Yes.
 > Will it run on low-end devices?
 
 It should, but I couldn't test it. It works with the 512MB-ram emulator, so I'm quite confident that it should be ok on real devices too.
+
+# Legal
+
+This code is in no way affiliated with, authorized, maintained, sponsored or endorsed by Niantic, The Pokémon Company, Nintendo or any of its affiliates or subsidiaries. This is an independent and unofficial API for educational use ONLY. Use at your own risk.
 
 # Credits
 
