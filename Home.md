@@ -82,8 +82,8 @@ If you want to provide feedback and/or report a bug, please use [Github Issues](
 The goal of this project is to learn and experiment, but if you want to support my work please do one of the following:
 
 * Download my free beta app [One Auth](https://www.microsoft.com/en-us/store/apps/one-auth/9nblggh4nhtl)
-* Donate using PayPal [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CZB2MWEN2JZAN)
-* Donate using BitCoin [14RPn1KcK1fvCvhDcuyUmUoeLymHiBAY21](bitcoin:14RPn1KcK1fvCvhDcuyUmUoeLymHiBAY21)
+* Donate using PayPal: [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CZB2MWEN2JZAN)
+* Donate using BitCoin: [14RPn1KcK1fvCvhDcuyUmUoeLymHiBAY21](bitcoin:14RPn1KcK1fvCvhDcuyUmUoeLymHiBAY21)
 
 ![14RPn1KcK1fvCvhDcuyUmUoeLymHiBAY21](http://i.imgur.com/VYCOjU4.png)
 
