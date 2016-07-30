@@ -49,6 +49,7 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemonâ
 * Map elements are shown on wrong position if you zoom out too much
 * Menus and text don't scale with screen size
 * Suspension is a mess for some reasons
+* ***Error: NUTC3054:The generic parameters are too complex. This may be an indication of infinite generic expansion which is not currently supported while loading type 'C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<System.__Canon, System.__Canon>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>'. while computing compilation roots.* when buidling with Release configuration**
 * Typos, errors and other things because I'm not a native English speaker
 * **App may become unstable after some unexpected responses from server as they changed something recently ([source](https://www.reddit.com/r/pokemongodev/comments/4v4akf/did_niantic_do_something_to_their_public_apis/))**
 
