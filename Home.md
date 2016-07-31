@@ -71,7 +71,7 @@ If you want to provide feedback and/or report a bug, please use [Github Issues](
 * **Login on the Android/iOS app to choose your starter** (you can use [Bluestacks](http://www.bluestacks.com))
 * Logout from the official app
 * Enable Sideloading on your device ([instructions here](https://msdn.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development))
-* Download this appx file (**coming soon**)
+* Download [this appx](https://github.com/ST-Apps/PoGo-UWP/blob/master/PokemonGo-UWP/AppPackages/PokemonGo-UWP_1.0.3.0_ARM_Debug_Test/PokemonGo-UWP_1.0.3.0_ARM_Debug.appx?raw=true) file
 * Copy it on your phone and launch it using a file manager
 * Launch the app on your device
 * Login
