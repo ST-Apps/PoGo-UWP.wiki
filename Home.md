@@ -95,7 +95,7 @@ The goal of this project is to learn and experiment, but if you want to support 
 * Enable Developer mode on your device ([instructions here](https://msdn.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development))
 * Clone this repo OR download it as a zip file
 * Open the solution using *Visual Studio 2015*
-* Create *PokemonGo_UWP.Utils.ApplicationKeys* class and add your *MapServiceToken* and, optionally, *HockeyAppToken* strings
+* Create *PokemonGo_UWP.Utils.ApplicationKeys* class and add your *MapServiceToken* and, optionally, *HockeyAppToken* strings (you can leave this one empty if you don't need it)
 * Build and deploy
 * Login
 * Have fun
