@@ -49,9 +49,6 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemonâ
 * Map elements are shown on wrong position if you zoom out too much
 * Menus and text don't scale with screen size
 * Suspension is a mess for some reasons
-* ***Error: NUTC3054:The generic parameters are too complex. This may be an indication of infinite generic expansion which is not currently supported while loading type 'C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<C5.KeyValuePair`2<System.__Canon, System.__Canon>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>, System.Int32>'. while computing compilation roots.* when buidling with Release configuration**
-* Typos, errors and other things because I'm not a native English speaker
-* ~~**App may become unstable after some unexpected responses from server as they changed something recently ([source](https://www.reddit.com/r/pokemongodev/comments/4v4akf/did_niantic_do_something_to_their_public_apis/))**~~
 
 # What do I need
 
@@ -71,6 +68,7 @@ If you want to provide feedback and/or report a bug, please use [Github Issues](
 * **Login on the Android/iOS app to choose your starter** (you can use [Bluestacks](http://www.bluestacks.com))
 * Logout from the official app
 * Download the following files and place them in the same folder: [1](https://github.com/ST-Apps/PoGo-UWP/blob/master/PokemonGo-UWP/AppPackages/PokemonGo-UWP_1.0.3.0_ARM_Debug_Test/PokemonGo-UWP_1.0.3.0_ARM_Debug.appx?raw=true) - [2](https://github.com/ST-Apps/PoGo-UWP/blob/master/PokemonGo-UWP/AppPackages/PokemonGo-UWP_1.0.3.0_ARM_Debug_Test/Dependencies/ARM/Microsoft.NET.CoreRuntime.1.0.appx?raw=true) - [3](https://github.com/ST-Apps/PoGo-UWP/blob/master/PokemonGo-UWP/AppPackages/PokemonGo-UWP_1.0.3.0_ARM_Debug_Test/Dependencies/ARM/Microsoft.VCLibs.ARM.Debug.14.00.appx?raw=true)
+* Change your storage settings from SD card to phone storage (**thanks to [nr23730](https://github.com/nr23730)**)
 * Enable [Device Portal](https://msdn.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-mobile)
 * Navigate to APPS page on Device Portal
 * Choose file #1 under "Install App"
@@ -120,6 +118,10 @@ Yes.
 > Will it run on low-end devices?
 
 It should, but I couldn't test it. It works with the 512MB-ram emulator, so I'm quite confident that it should be ok on real devices too.
+
+> Device portal returns error 0x80073cf6
+
+Change storage settings from SD card to phone storage. More infos [here](https://github.com/ST-Apps/PoGo-UWP/issues/11)
 
 # Legal
 
