@@ -16,7 +16,7 @@
 
 # What is PoGo-UWP?
 
-PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemon™ Go](http://pokemongo.nianticlabs.com/it/) Android/iOS game. Being a client, this means that it gives you the ability to play in the same game-world as your friends that are playing with an Android or iOS device.
+PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemon™ Go](http://pokemongo.nianticlabs.com/) Android/iOS game. Being a client, this means that it gives you the ability to play in the same game-world as your friends that are playing with an Android or iOS device.
 
 # Why PoGo-UWP?
 
