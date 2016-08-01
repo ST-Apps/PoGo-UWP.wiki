@@ -33,7 +33,7 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemonâ
 
 # Todo
 
-Check [milestones](https://github.com/ST-Apps/PoGo-UWP/milestone) to see what are we working on!
+Check [milestones](https://github.com/ST-Apps/PoGo-UWP/milestones) to see what are we working on!
 
 # Known issues
 
