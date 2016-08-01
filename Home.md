@@ -106,6 +106,8 @@ It should, but I couldn't test it. It works with the 512MB-ram emulator, so I'm 
 
 Change storage settings from SD card to phone storage. More infos [here](https://github.com/ST-Apps/PoGo-UWP/issues/11)
 
+If you already had the app installed, probably a reboot is required (reported by [f1516904](https://github.com/f1516904))
+
 > How can I logout?
 
 Press the Pokeball and hit the "LOGOUT" button in the top right corner.
