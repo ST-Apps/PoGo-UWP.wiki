@@ -34,27 +34,11 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemon�
 
 # Todo
 
-* Move to [POGOLib](https://github.com/AeonLucid/POGOLib) OR to the previous [Rocket-API](https://github.com/FeroxRev/Pokemon-Go-Rocket-API) based on which repo gets updated the most
-* Improve layout/UI/animations
-* Fix crashes
-* Add Google Login support
-* Make better code
-* Add eggs support
-* Add Pokedex and inventory management
-* Add gyms support
+Check [milestones](https://github.com/ST-Apps/PoGo-UWP/milestone) to see what are we working on!
 
 # Known issues
 
-* Random crashes when tapping/panning map after catching a Pokemon™ or after visiting a PokeStop
-* Map elements are shown on wrong position if you zoom out too much
-* Menus and text don't scale with screen size
-* Suspension is a mess for some reasons
-
-# What do I need
-
-* Images for missing buttons (inventory, Pokedex™ and other things)
-* Strings (item names, descriptions)
-* Park/Desert backgrounds
+Check [issues](https://github.com/ST-Apps/PoGo-UWP/issues) to see what are the known issues!
 
 # How to help
 
