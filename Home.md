@@ -106,6 +106,10 @@ It should, but I couldn't test it. It works with the 512MB-ram emulator, so I'm 
 
 Change storage settings from SD card to phone storage. More infos [here](https://github.com/ST-Apps/PoGo-UWP/issues/11)
 
+> How can I logout?
+
+Press the Pokeball and hit the "LOGOUT" button in the top right corner.
+
 # Legal
 
 This code is in no way affiliated with, authorized, maintained, sponsored or endorsed by Niantic, The Pokémon Company, Nintendo or any of its affiliates or subsidiaries. This is an independent and unofficial API for educational use ONLY. Use at your own risk.
