@@ -47,6 +47,8 @@ If you want to provide feedback and/or report a bug, please use [Github Issues](
 
 # Instructions (beginner)
 
+**[Video Instructions](https://www.youtube.com/watch?v=9SjUPlOYd_0&feature=youtu.be)** (thanks to [tofylion](https://github.com/tofylion))
+
 * Create a [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account
 * **Login on the Android/iOS app to choose your starter** (you can use [Bluestacks](http://www.bluestacks.com))
 * Logout from the official app
