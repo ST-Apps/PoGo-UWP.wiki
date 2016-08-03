@@ -2,7 +2,7 @@
 
 1. [How i can help?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#how-i-can-help)
 2. [Where is ApplicationKeys?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#where-is-applicationkeys)
-3. [PokemonGoAPI common errors](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#pokemongoapi-common-errors)
+3. [PoGo common errors](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#pogo-common-errors)
 
 # How i can help?
 
@@ -29,7 +29,7 @@ namespace PokemonGo_UWP.Utils
 }
 ```
 
-# PokemonGoAPI common errors
+# PoGo common errors
 
 **I can no longer compile the PokemonGoAPI project**
 
