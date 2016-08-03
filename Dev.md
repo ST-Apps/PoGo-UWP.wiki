@@ -1,7 +1,7 @@
 ### Table of contents
 
 1. [How i can help?](https://github.com/ST-Apps/PoGo-UWP/wiki#how-i-can-help?)
-2. [where is ?](https://github.com/ST-Apps/PoGo-UWP/wiki#how-i-can-help?)
+2. [Where is ApplicationKeys.cs](https://github.com/ST-Apps/PoGo-UWP/wiki#how-i-can-help?)
 
 # How i can help?
 
@@ -18,16 +18,16 @@ using System.Text;
 using System.Threading.Tasks;
 
 > using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace PokemonGo_UWP.Utils
-{
-    public static class ApplicationKeys
-    {
-        public static string MapServiceToken = "{BING_MAP_API_KEY}";
-        public static string HockeyAppToken = null;
-    }
-}
+> using System.Collections.Generic;
+> using System.Linq;
+> using System.Text;
+> using System.Threading.Tasks;
+> 
+> namespace PokemonGo_UWP.Utils
+> {
+>     public static class ApplicationKeys
+>     {
+>         public static string MapServiceToken = "{BING_MAP_API_KEY}";
+>         public static string HockeyAppToken = null;
+>     }
+> }
