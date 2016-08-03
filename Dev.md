@@ -1,7 +1,7 @@
 ### Table of contents
 
-1. [How i can help?](https://github.com/ST-Apps/PoGo-UWP/wiki#how-i-can-help?)
-2. [Where is ApplicationKeys.cs](https://github.com/ST-Apps/PoGo-UWP/wiki#how-i-can-help?)
+1. [How i can help?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#how-i-can-help?)
+2. [Where is ApplicationKeys.cs](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#where-is-applicationKeys.cs?)
 
 # How i can help?
 
