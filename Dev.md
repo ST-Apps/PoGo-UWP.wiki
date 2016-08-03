@@ -1,16 +1,16 @@
-### Table of contents
+### Table of Contents
 
-1. [How i can help?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#how-i-can-help)
+1. [How can I help?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#how-can-i-help)
 2. [Where is ApplicationKeys?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#where-is-applicationkeys)
-3. [PoGo common errors](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#pogo-common-errors)
+3. [PoGo Common Errors](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#pogo-common-errors)
 
-# How i can help?
+# How can I help?
 
-First of all you have to join the [Discord](https://discord.gg/4GMbEWH). You can help us with push new lines of code, improve our UI or help with translations. This application is developed by the community for the community. Any suggestion is welcome, but always respecting the opinions of others. Remeber: there is no me, you or other, but only us.
+First of all, we recommend you join one of our group chats - [Discord](https://discord.gg/4GMbEWH), [Telegram](https://telegram.me/joinchat/B7KoEj6EIKEhFKamP44tHQ) or [Skype](https://join.skype.com/hOeCHq2oEyhA). We also have a [subreddit](https://www.reddit.com/r/PoGoUWP/). This means you can join the discussion, and help us to push new lines of code, improve our UI or translate the app. This application is developed by the community for the community. Any suggestion is welcome, but please remember to always respect the opinions of others. Remember, there is no me, you or other, but only us - we are a team!
 
 # Where is ApplicationKeys?
 
-There is no ApplicationKeys.cs inside the project. You have to create it. First of all you have to get your Bing Map Key from here: https://www.bingmapsportal.com . After copy this line of code and insert your API key.
+There is no ApplicationKeys.cs inside the project - you must create it. If you require a Bing Maps API key, register for one at https://www.bingmapsportal.com. After you have obtained the key, copy this class into the project and insert your API key in the place of {Bing Map API key}. You do not require a HockeyApp token.
 
 ```C#
 using System;
@@ -29,7 +29,9 @@ namespace PokemonGo_UWP.Utils
 }
 ```
 
-# PoGo common errors
+
+
+# PoGo Common Errors
 
 **I can no longer compile the PokemonGoAPI project**
 
@@ -39,4 +41,6 @@ The type or namespace 'Cryptography' does not exist in the namespace 'System.Sec
 The type or namespace name 'RSAParameters' could not be found (are you missing a using directive or an assembly reference?)
 ```
 
-If you right-click on PokemonGoAPI in the Solution Explorer (not PokemonGo-UWP), go to Add -> Reference, and click Browse, you can navigate to the DLL. I found the one I used in "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework.NETFramework\v4.6.1\System.Security.dll", although you might not have the "v4.6.1" version, so just choose the latest one you have. Click add, make sure the DLL is ticked, and click OK. You might have to rebuild the project.
+If you right-click on PokemonGoAPI in the Solution Explorer (not PokemonGo-UWP), go to Add -> Reference, and click Browse, you can navigate to the DLL. The DLL can be found in "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework.NETFramework\{version}\System.Security.dll", replacing {version} with the latest version of the .NET Framework you have in that folder. Click 'Add', make sure the DLL is ticked, and click OK. You may have to rebuild the project.
+
+If you are having other issues relating to types, namespaces or other things not existing, we recommend cleaning and building the project, which will help load in the references for the project to work.
