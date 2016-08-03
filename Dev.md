@@ -2,6 +2,7 @@
 
 1. [How i can help?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#how-i-can-help)
 2. [Where is ApplicationKeys?](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#where-is-applicationkeys)
+3. [PokemonGoAPI common errors](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev#pokemongoapi-common-errors)
 
 # How i can help?
 
@@ -27,3 +28,13 @@ namespace PokemonGo_UWP.Utils
     }
 }
 ```
+
+# PokemonGoAPI common errors
+
+```C#
+The type or namespace 'Cryptography' does not exist in the namespace 'System.Security' (are you missing an assembly reference?) -> PokemonGoAPI -> GoogleLogin.cs
+The type or namespace 'Cryptography' does not exist in the namespace 'System.Security' (are you missing an assembly reference?) -> PokemonGoAPI -> GSPOAuthSharp.cs
+The type or namespace name 'RSAParameters' could not be found (are you missing a using directive or an assembly reference?)
+```
+
+If you right-click on PokemonGoAPI in the Solution Explorer (not PokemonGo-UWP), go to Add -> Reference, and click Browse, you can navigate to the DLL. I found the one I used in "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework.NETFramework\v4.6.1\System.Security.dll", although you might not have the "v4.6.1" version, so just choose the latest one you have. Click add, make sure the DLL is ticked, and click OK. You might have to rebuild the project.
