@@ -5,7 +5,7 @@
 
 # How i can help?
 
-First of all you have to join the [Skype Chat](https://join.skype.com/hOeCHq2oEyhA). You can help us with push new lines of code, improve our UI or help with translations. This application is developed by the community for the community. Any suggestion is welcome, but always respecting the opinions of others. Remeber: there is no me, you or other, but only us.
+First of all you have to join the [Discord](https://discord.gg/4GMbEWH). You can help us with push new lines of code, improve our UI or help with translations. This application is developed by the community for the community. Any suggestion is welcome, but always respecting the opinions of others. Remeber: there is no me, you or other, but only us.
 
 # Where is ApplicationKeys?
 
