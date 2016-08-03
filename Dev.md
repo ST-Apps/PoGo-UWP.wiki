@@ -11,6 +11,7 @@ First of all you have to join the [Skype Chat](https://join.skype.com/hOeCHq2oEy
 
 There is no ApplicationKeys.cs inside the project. You have to create it. First of all you have to get your Bing Map Key from here: https://www.bingmapsportal.com . After copy this line of code and insert your API key.
 
+```C#
 using System;
 using System.Collections.Generic;
 using System.Linq;
@@ -25,4 +26,4 @@ namespace PokemonGo_UWP.Utils
         public static string HockeyAppToken = null;
     }
 }
-
+```
