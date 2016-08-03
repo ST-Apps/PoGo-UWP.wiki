@@ -31,6 +31,8 @@ namespace PokemonGo_UWP.Utils
 
 # PokemonGoAPI common errors
 
+_I can no longer compile the PokemonGoAPI project_
+
 ```C#
 The type or namespace 'Cryptography' does not exist in the namespace 'System.Security' (are you missing an assembly reference?) -> PokemonGoAPI -> GoogleLogin.cs
 The type or namespace 'Cryptography' does not exist in the namespace 'System.Security' (are you missing an assembly reference?) -> PokemonGoAPI -> GSPOAuthSharp.cs
