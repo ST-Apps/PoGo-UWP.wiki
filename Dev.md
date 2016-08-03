@@ -12,8 +12,11 @@ First of all you have to join the [Skype Chat](https://join.skype.com/hOeCHq2oEy
 There is no ApplicationKeys.cs inside the project. You have to create it. First of all you hgave to get your Bing Mapp Key from here: https://www.bingmapsportal.com . After copy this line of code and insert your API key.
 
 `using System;`
+
 `using System.Collections.Generic;`
+
 `using System.Linq;`
+
 `using System.Text;`
 `using System.Threading.Tasks;`
 
