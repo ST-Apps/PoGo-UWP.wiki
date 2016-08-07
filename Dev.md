@@ -28,8 +28,27 @@ namespace PokemonGo_UWP.Utils
     }
 }
 ```
+**Update**: We are thinking to move to another map service for the next version. So, update your ApplicationKeys.cs 
 
+```C#
+using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Text;
+using System.Threading.Tasks;
 
+namespace PokemonGo_UWP.Utils
+{
+    public static class ApplicationKeys
+    {
+        public static string MapServiceToken = "{Bing Map API key}";
+        public static string HockeyAppToken = null;
+        public static string MapBoxTokens = null;
+        public static string MapBoxStylesLight = null;
+        public static string MapBoxStylesDark = null;
+    }
+}
+```
 
 # PoGo Common Errors
 
