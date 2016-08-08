@@ -63,3 +63,7 @@ The type or namespace name 'RSAParameters' could not be found (are you missing a
 If you right-click on PokemonGoAPI in the Solution Explorer (not PokemonGo-UWP), go to Add -> Reference, and click Browse, you can navigate to the DLL. The DLL can be found in "C:\Program Files (x86)\Reference Assemblies\Microsoft\Framework.NETFramework\{version}\System.Security.dll", replacing {version} with the latest version of the .NET Framework you have in that folder. Click 'Add', make sure the DLL is ticked, and click OK. You may have to rebuild the project.
 
 If you are having other issues relating to types, namespaces or other things not existing, we recommend cleaning and building the project, which will help load in the references for the project to work.
+
+**I can no longer compile the PokemonGoAPI project**
+
+Select a random file in the API project (doesn't matter what).Then go to Project > Properties > Build > Safe Code and check Allow unsafe code.
