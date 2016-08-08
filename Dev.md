@@ -64,6 +64,6 @@ If you right-click on PokemonGoAPI in the Solution Explorer (not PokemonGo-UWP),
 
 If you are having other issues relating to types, namespaces or other things not existing, we recommend cleaning and building the project, which will help load in the references for the project to work.
 
-**I can no longer compile the PokemonGoAPI project**
+**I have some problems with safe code**
 
 Select a random file in the API project (doesn't matter what).Then go to Project > Properties > Build > Safe Code and check Allow unsafe code.
