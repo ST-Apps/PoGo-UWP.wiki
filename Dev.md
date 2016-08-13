@@ -43,9 +43,9 @@ namespace PokemonGo_UWP.Utils
     {
         public static string MapServiceToken = "{Bing Map API key}";
         public static string HockeyAppToken = null;
-        public static string MapBoxTokens = null;
-        public static string MapBoxStylesLight = null;
-        public static string MapBoxStylesDark = null;
+        public static string[] MapBoxTokens = {};
+        public static string[] MapBoxStylesLight = {};
+        public static string[] MapBoxStylesDark = {};
     }
 }
 ```
