@@ -2,7 +2,6 @@
 
 1. [What is PoGo-UWP?](https://github.com/ST-Apps/PoGo-UWP/wiki#what-is-pogo-uwp)
 1. [Why PoGo-UWP?](https://github.com/ST-Apps/PoGo-UWP/wiki#why-pogo-uwp)
-1. [Current features](https://github.com/ST-Apps/PoGo-UWP/wiki#current-features)
 1. [Todo](https://github.com/ST-Apps/PoGo-UWP/wiki#todo)
 1. [Known issues](https://github.com/ST-Apps/PoGo-UWP/wiki#known-issues)
 1. [How to help](https://github.com/ST-Apps/PoGo-UWP/wiki#how-to-help)
@@ -22,14 +21,6 @@ PoGo-UWP is an UWP (_Universal Windows Platform_) client for [Niantic's Pokemon�
 * Because learning new things is always cool
 * Because it could be done
 * Because Microsoft rejected my job application saying that I wasn't showing enough "passion", and this proves them wrong :)
-
-# Current features
-
-* Login with [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) accounts
-* Similar UI as the Android/iOS version but 2D only
-* Use the map to see both Pokemons and PokeStops near your location
-* **Catch Pokemons**
-* **Visit PokeStops and get new items**
 
 # Todo
 
@@ -52,12 +43,11 @@ If you want to provide feedback and/or report a bug, please use [Github Issues](
 * Create a [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account
 * **Login on the Android/iOS app to choose your starter** (you can use [Bluestacks](http://www.bluestacks.com))
 * Logout from the official app
-* Download the following files and place them in the same folder: [1](https://github.com/ST-Apps/PoGo-UWP/blob/master/PokemonGo-UWP/AppPackages/PokemonGo-UWP_1.0.3.0_ARM_Debug_Test/PokemonGo-UWP_1.0.3.0_ARM_Debug.appx?raw=true) - [2](https://github.com/ST-Apps/PoGo-UWP/blob/master/PokemonGo-UWP/AppPackages/PokemonGo-UWP_1.0.3.0_ARM_Debug_Test/Dependencies/ARM/Microsoft.NET.CoreRuntime.1.0.appx?raw=true) - [3](https://github.com/ST-Apps/PoGo-UWP/blob/master/PokemonGo-UWP/AppPackages/PokemonGo-UWP_1.0.3.0_ARM_Debug_Test/Dependencies/ARM/Microsoft.VCLibs.ARM.Debug.14.00.appx?raw=true)
 * Change your storage settings from SD card to phone storage (**thanks to [nr23730](https://github.com/nr23730)**)
 * Enable [Device Portal](https://msdn.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-mobile)
 * Navigate to APPS page on Device Portal
-* Choose file #1 under "Install App"
-* Click on "Add Dependency" twice and add both file #2 and #3
+* Choose file #1 under "Install App" (the first .appx downloaded from Release tab)
+* Click on "Add Dependency" twice and add both file #2 and #3 (the other two files)
 * Click on "Go" under "Deploy" and wait until "Done!" is shown
 * Launch the app on your device
 * Login
@@ -72,16 +62,7 @@ The goal of this project is to learn and experiment, but if you want to support 
 
 # Instructions (expert)
 
-* Create a [Pokemon™ Trainer Club](https://www.pokemon.com/us/pokemon-trainer-club/) account
-* **Login on the Android/iOS app to choose your starter** (you can use [Bluestacks](http://www.bluestacks.com))
-* Logout from the official app
-* Enable Developer mode on your device ([instructions here](https://msdn.microsoft.com/en-us/windows/uwp/get-started/enable-your-device-for-development))
-* Clone this repo OR download it as a zip file
-* Open the solution using *Visual Studio 2015*
-* Create *PokemonGo_UWP.Utils.ApplicationKeys* class and add your *MapServiceToken* and, optionally, *HockeyAppToken* strings (you can leave this one empty if you don't need it)
-* Build and deploy
-* Login
-* Have fun
+Check [Dev Wiki](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev)
 
 # FAQ
 
@@ -106,10 +87,6 @@ It should, but I couldn't test it. It works with the 512MB-ram emulator, so I'm 
 Change storage settings from SD card to phone storage. More infos [here](https://github.com/ST-Apps/PoGo-UWP/issues/11)
 
 If you already had the app installed, probably a reboot is required (reported by [f1516904](https://github.com/f1516904))
-
-> How can I logout?
-
-Press the Pokeball and hit the "LOGOUT" button in the top right corner.
 
 # Legal
 
