@@ -46,8 +46,8 @@ If you want to provide feedback and/or report a bug, please use [Github Issues](
 * Change your storage settings from SD card to phone storage (**thanks to [nr23730](https://github.com/nr23730)**)
 * Enable [Device Portal](https://msdn.microsoft.com/en-us/windows/uwp/debug-test-perf/device-portal-mobile)
 * Navigate to APPS page on Device Portal
-* Choose file #1 under "Install App" (the first .appx downloaded from Release tab)
-* Click on "Add Dependency" twice and add both file #2 and #3 (the other two files)
+* Choose *PokemonGo-UWP_version.appx* under "Install App"
+* Click on "Add Dependency" twice and add the remaining files
 * Click on "Go" under "Deploy" and wait until "Done!" is shown
 * Launch the app on your device
 * Login
