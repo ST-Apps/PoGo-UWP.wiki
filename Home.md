@@ -1,1 +1,4 @@
-Welcome to the PoGo-UWP wiki!
+Welcome to the PoGo Wiki!
+Check the best resourse based on your language.
+
+[EN](asd)
