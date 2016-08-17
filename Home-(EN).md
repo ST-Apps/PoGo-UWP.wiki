@@ -1,16 +1,16 @@
 ### Table of contents
 
-1. [What is PoGo-UWP?](https://github.com/ST-Apps/PoGo-UWP/wiki#what-is-pogo-uwp)
-1. [Why PoGo-UWP?](https://github.com/ST-Apps/PoGo-UWP/wiki#why-pogo-uwp)
-1. [Todo](https://github.com/ST-Apps/PoGo-UWP/wiki#todo)
-1. [Known issues](https://github.com/ST-Apps/PoGo-UWP/wiki#known-issues)
-1. [How to help](https://github.com/ST-Apps/PoGo-UWP/wiki#how-to-help)
-1. [Support my work](https://github.com/ST-Apps/PoGo-UWP/wiki#support-my-work)
-1. [Instructions (beginner)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-beginner)
-1. [Instructions (expert)](https://github.com/ST-Apps/PoGo-UWP/wiki#instructions-expert)
-1. [FAQ](https://github.com/ST-Apps/PoGo-UWP/wiki#faq)
-1. [Legal](https://github.com/ST-Apps/PoGo-UWP/wiki#legal)
-1. [Credits](https://github.com/ST-Apps/PoGo-UWP/wiki#credits)
+1. [What is PoGo-UWP?](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#what-is-pogo-uwp)
+1. [Why PoGo-UWP?](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#why-pogo-uwp)
+1. [Todo](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#todo)
+1. [Known issues](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#known-issues)
+1. [How to help](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#how-to-help)
+1. [Instructions (beginner)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#instructions-beginner)
+1. [Support my work](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#support-my-work)
+1. [Instructions (expert)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#instructions-expert)
+1. [FAQ](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#faq)
+1. [Legal](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#legal)
+1. [Credits](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN)#credits)
 
 # What is PoGo-UWP?
 
