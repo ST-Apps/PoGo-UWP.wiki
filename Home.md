@@ -2,3 +2,5 @@ Welcome to the PoGo Wiki!
 Check the best resourse based on your language.
 
 [Informations about the project (EN)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(EN))
+[Informations about the project (DE)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(DE))
+[Informations about the project (IT)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(IT))
