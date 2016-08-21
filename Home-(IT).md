@@ -1,16 +1,3 @@
-# Indice
-1. Cos’è PoGo-UWP”
-2. Perchè PoGo-UWP
-3. Lavori in corso
-4. Problemi conosciuti
-5. Come aiutare
-6. Supporta il mio lavoro
-7. Istruzioni (principiante)
-8. Instructioni (esperto)
-9. FAQ
-10. Informazioni Legali
-11. Crediti
-
 # Cos’è PoGo-UWP
 PoGo-UWP è un client UWP (Universal Windows Platform) del il gioco di[ Niantic PokemonTM GO ](http://pokemongo.nianticlabs.com/)disponibile su Android e iOS. Essendo un client, vuol dire che ti darà la possibilità di giocare nello stesso mondo-gioco dei tuoi amici che giocano con un dispositivo Android o iOS.
 # Perchè PoGo-Uwp
