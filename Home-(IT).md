@@ -34,17 +34,23 @@ Scarica la mia app gratuita [One Auth
 # Istruzioni (esperto)
 Vai sulla [Dev Wiki](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev)
 # FAQ
+
 **Questo progetto funziona su Windows Phone 8.1?**
 No. Però chiunque è libero di creare un port per WP8.1 se lui vuole.
+
 **Il gioco supporta l’ AR e il 3D?**
 No. Sono solo uno sviluppatore, Non sono Niantic.
+
 **Posso giocare con lo stesso account che uso sul mio dispositivo Android o iOS?**
 Sì.
+
 **Funziona su device di fascia bassa?**
 Sì, ma non lo ho testato io. Funziona sull’ emulatore con 512MB di Ram ed alcuni utenti hanno avuto riscontri positivi.
+
 **Il Device Portal da l’errore 0x80073cf6**
 Cambia le impostazioni della memoria dalla scheda SD alla memoria del telefono. Ulteriori informazioni qui.
 Se hai già installato l’app allora devi riavviare il dispositivo (riportato da[ f1516904](https://github.com/f1516904))
+
 # Informazioni Legali
 Questo codice non è in nessun modo affiliato, autorizzato, mantenuto, sponsorizzato o approvato da Niantic, The Pokémon Company, Nintendo o altri affiliati a queste società. Questa è un indipendente e non ufficiale API per il solo uso educativo. Usala a tuo rischio.
 # Crediti
