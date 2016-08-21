@@ -1,5 +1,3 @@
-Here comes the German version. You will have to add the PayPal button, it got lost on the way. I used this handy tool to convert the word document to markdown: https://word-to-markdown.herokuapp.com/ I can recommend it for anyone who translates the wiki.
-
 # Was ist PoGo-UWP?
 
 PoGo-UWP ist ein UWP-Client (_Universal Windows Platform_) für [Niantics Pokemon™ Go](http://pokemongo.nianticlabs.com/) Android/iOS Spiel. Dieser Client ermöglicht es dir zusammen mit deinen Freunden die Android- oder iOS-Geräte nutzen in der gleichen Welt zusammen zu spielen.
