@@ -52,27 +52,20 @@ Siehe [Dev Wiki](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev) (englischsprachig
 
 # FAQ
 
-Ist die App mit Windows Phone 8.1 kompatibel?
-
+**Ist die App mit Windows Phone 8.1 kompatibel?**
 Nein. Aber wer will, kann meinen Code auf WP8.1 portieren.
 
-Unterstützt die App AR &amp; 3D?
-
+**Unterstützt die App AR &amp; 3D?**
 Nein, weder noch. Ich bin nur ein einzelner Entwickler und nicht Niantic.
 
-Kann ich das selbe Konto nutzen, das ich auch auf Android/iOS benutze?
-
+**Kann ich das selbe Konto nutzen, das ich auch auf Android/iOS benutze?**
 Ja.
 
-Ist die App mit leistungsschwachen Geräten kompatibel?
-
+**Ist die App mit leistungsschwachen Geräten kompatibel?**
 Sollte sie sein, habe ich aber noch nicht ausprobiert. Die App funktioniert im 512MB-Ram-Emulator, also gehe ich davon aus, dass sie auch auf leistungsschwachen Geräten stabil läuft.
 
 Ich bekomme Fehler 0x80073cf6 im Device Portal
-
-Ändere deine Speichereinstellungen von SD-Karte auf den internen Speicher. Weitere Infos findest du [hier](https://github.com/ST-Apps/PoGo-UWP/issues/11).
-
-Wenn du die App bereits installiert hattest, wirst du dein Gerät wahrscheinlich neu starten müssen. (Von [f1516904](https://github.com/f1516904) gemeldet)
+Ändere deine Speichereinstellungen von SD-Karte auf den internen Speicher. Weitere Infos findest du [hier](https://github.com/ST-Apps/PoGo-UWP/issues/11). Wenn du die App bereits installiert hattest, wirst du dein Gerät wahrscheinlich neu starten müssen. (Von [f1516904](https://github.com/f1516904) gemeldet)
 
 # Rechtliches
 
