@@ -8,8 +8,8 @@ Check the best resourse based on your language.
 * [Informations about the project (TR)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(TR))
 * [Informations about the project (RU)](https://github.com/ST-Apps/PoGo-UWP/wiki/Home-(RU))
 
-(We no longer accept wiki for the HOME)
+_(We no longer accept wiki for the HOME)_
 
-Others wiki page.
+**Others wiki page.**
 
 * [Information for DEV (EN)](https://github.com/ST-Apps/PoGo-UWP/wiki/Dev-(EN))
