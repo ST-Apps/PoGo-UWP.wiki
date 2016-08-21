@@ -64,7 +64,7 @@ Ja.
 **Ist die App mit leistungsschwachen Geräten kompatibel?**
 Sollte sie sein, habe ich aber noch nicht ausprobiert. Die App funktioniert im 512MB-Ram-Emulator, also gehe ich davon aus, dass sie auch auf leistungsschwachen Geräten stabil läuft.
 
-Ich bekomme Fehler 0x80073cf6 im Device Portal
+**Ich bekomme Fehler 0x80073cf6 im Device Portal**
 Ändere deine Speichereinstellungen von SD-Karte auf den internen Speicher. Weitere Infos findest du [hier](https://github.com/ST-Apps/PoGo-UWP/issues/11). Wenn du die App bereits installiert hattest, wirst du dein Gerät wahrscheinlich neu starten müssen. (Von [f1516904](https://github.com/f1516904) gemeldet)
 
 # Rechtliches
