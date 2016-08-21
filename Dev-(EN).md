@@ -31,7 +31,7 @@ namespace PokemonGo_UWP.Utils
 
 #PoGo Common Errors
 * **I have some problems with safe code**
-Select a random file in the API project (doesn't matter what).Then go to Project > Properties > Build > Safe Code and check Allow unsafe code.
+* Select a random file in the API project (doesn't matter what).Then go to Project > Properties > Build > Safe Code and check Allow unsafe code.
 
 #Other informations
 If you think there are common mistakes that need to be added, write in this issue.
