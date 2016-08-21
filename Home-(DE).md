@@ -44,7 +44,7 @@ Jede Art der Hilfe ist willkommen! Gerne kannst du eine Pull-Anfrage senden und 
 Ziel dieses Projektes ist es, auszuprobieren und dazuzulernen. Aber wenn du willst, kannst du mich gerne unterstützen:
 
 - Lade meine kostenlose App [One Auth](https://www.microsoft.com/en-us/store/apps/one-auth/9nblggh4nhtl) herunter (Beta)
-- Spende über PayPal: **_$PayPal button goes here$_**
+- Spende über PayPal: [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=CZB2MWEN2JZAN)
 
 # Anleitung (Experten)
 
